@@ -1,0 +1,44 @@
+# ── 🔴 EN ÖNEMLİSİ: GÖRÜNTÜ ASLA DEPOYA GİRMEZ ──────────────────────────────
+# Bu kütüphane kimlik içeren belge görüntüleriyle çalışır. Bir test görüntüsünün
+# yanlışlıkla commit'lenmesi, kütüphanenin önlemek için var olduğu şeyin ta kendisidir.
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.pdf
+*.heic
+ornekler/
+samples/
+test_goruntuleri/
+
+# Çıktı / geçici
+*.log
+cikti/
+out/
+tmp/
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# Ortam ve sır
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Editör / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

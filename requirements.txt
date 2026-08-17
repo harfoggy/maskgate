@@ -1,0 +1,25 @@
+# maskgate — Python bağımlılıkları
+# Sürümler tahmin DEĞİL: 14 Ağustos 2026'da çalışan ortamdan `pip freeze` ile okundu.
+
+pillow==12.2.0
+numpy==2.5.0
+pytesseract==0.3.13
+pyzbar==0.1.9
+pylibdmtx==0.1.10
+
+# Windows OCR (birincil tespit motoru). Bu paketler yüzünden kütüphane
+# şu an WINDOWS'A BAĞLIDIR — taşınabilirlik açık bir sınırdır, README'de yazılı.
+winrt-runtime==3.2.1
+winrt-Windows.Foundation==3.2.1
+winrt-Windows.Foundation.Collections==3.2.1
+winrt-Windows.Globalization==3.2.1
+winrt-Windows.Graphics.Imaging==3.2.1
+winrt-Windows.Media.Ocr==3.2.1
+winrt-Windows.Storage.Streams==3.2.1
+
+# ── PIP İLE GELMEYEN SİSTEM BAĞIMLILIKLARI ──────────────────────────────────
+#   Tesseract OCR + Türkçe dil paketi (`tur`)
+#     Doğrulama motoru olarak kullanılır. Yoksa boru hattı fail-closed'a düşer
+#     ve HİÇBİR görüntü geçmez — bu bilinçli bir tasarım kararıdır, hata değil.
+#   ZBar ve libdmtx yerel kütüphaneleri
+#     pyzbar / pylibdmtx bunlara sarmalayıcıdır; Windows tekerleklerinde gömülü gelir.
